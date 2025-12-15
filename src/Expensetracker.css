@@ -1,0 +1,101 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+.title{
+    justify-content: center;
+    text-align: center;
+}
+.title_heading{
+    justify-content: center;
+    text-align: center;
+}
+.new{
+    text-align: center;
+}
+.form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.Expense-form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: lightblue;
+    margin: 10px 0px;
+    padding: 20px;
+    border-radius: 20px;
+    
+}
+.Expense-amount{
+    border: none;
+    outline: none;
+    padding: 10px;
+    box-shadow: 2px 2px 3px rgb(240, 233, 233);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.Expense_button{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s linear all;
+}
+.Expense_button:hover{
+    background-color: aqua;
+    
+   
+}
+.Expense-list{
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    margin-top: 10px;
+    list-style: none;
+}
+.Expense-list li{
+    display: flex;
+    justify-content: space-between;
+    min-width: 300px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+.Expense-list li .expense{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    
+
+}
+.Expense-list li button{
+    outline: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: medium;
+    background-color: aquamarine;
+    cursor: pointer;
+
+}
+.total-expenses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+
+}
+.expense{
+    margin-top: 15px;
+
+}
